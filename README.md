@@ -1,16 +1,14 @@
-## Hi there 👋
+# gbjnewman
 
-<!--
-**gbjnewman/gbjnewman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student interested in understanding how software works and building practical systems.
 
-Here are some ideas to get you started:
+I'm particularly interested in systems programming, algorithms, data structures, software architecture, and the practical application of artificial intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of interest
+
+- Systems programming and low-level software development
+- Algorithms, data structures, and mathematical foundations
+- Software architecture and engineering practices
+- Programming languages and developer tools
+- Artificial intelligence and AI-assisted software engineering
+- Automated systems and practical applications of AI
